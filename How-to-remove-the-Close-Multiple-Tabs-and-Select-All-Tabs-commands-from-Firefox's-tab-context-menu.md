@@ -1,6 +1,6 @@
 ## Reasons to do it
 - You never use them.
-- *Close Multiple Tabs* becomes redundant now that you can easily select tabs to the left/right and then `Ctrl+W`.
+- *Close Multiple Tabs* becomes redundant now that you can easily ***Select Tabs** > To the Left/Right* and then `Ctrl+W`.
 - So that ***Select Tabs*** doesn't have to share the `S` access key with *Select All Tabs*.
 
 ## Instructions
