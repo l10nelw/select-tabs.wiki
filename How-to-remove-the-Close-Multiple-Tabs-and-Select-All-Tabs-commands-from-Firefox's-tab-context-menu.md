@@ -1,6 +1,6 @@
 ## Reasons to do it
 - You never use them.
-- *Close Multiple Tabs* becomes redundant now that you can easily ***Select Tabs** > To the Left/Right* and then `Ctrl+W`.
+- *Close Multiple Tabs* becomes redundant now that you can ***Select Tabs** > To the Left/Right* and then `Ctrl+W`.
 - So that ***Select Tabs*** doesn't have to share the `S` access key with *Select All Tabs*.
 
 ## Instructions
@@ -15,7 +15,7 @@ If you already have a working *userChrome.css* setup, skip this section.
 1. Enter `about:support` in the address bar to find your profile folder. Open it.
 1. In your profile folder, create a folder named `chrome`, and inside it create a plain text file named `userChrome.css`.
 
-### In your userChrome.css file...
+### In your userChrome.css file
 1. Add the following rule:
    ```
    /* Remove items from tab context menu */
