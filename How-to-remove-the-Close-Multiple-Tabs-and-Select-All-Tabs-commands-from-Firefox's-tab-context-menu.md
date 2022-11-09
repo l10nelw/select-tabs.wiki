@@ -12,7 +12,7 @@ If you already have a working *userChrome.css* setup, skip this section.
 1. Enter `about:config` in the address bar to access advanced preferences (you may be asked an "accept the risk" confirmation).
 1. Search for the `toolkit.legacyUserProfileCustomizations.stylesheets` setting, which enables support for *userChrome.css*.
 1. If the setting is not `true`, double-click it to toggle it.
-1. Enter `about:support` in the address bar to find your profile folder. Open it.
+1. Enter `about:support` in the address bar to find your **Profile Folder**. Open it.
 1. In your profile folder, create a folder named `chrome`, and inside it create a plain text file named `userChrome.css`.
 
 ### In your userChrome.css file
