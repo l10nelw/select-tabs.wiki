@@ -22,6 +22,7 @@ If you like using Select Tabs via keyboard shortcuts, here are some keyboard-dri
 
 - **Ctrl+1** all the way to **Ctrl+8** (or **Cmd+1..8**) switches to the first to eighth tab.
 - **Ctrl+9** switches to the last tab.
+- (What does Ctrl+0 do, you ask? It resets any zoom applied with Ctrl+- or Ctrl++.)
 - If you've enabled "Ctrl+Tab cycles through tabs in recently used order" in your browser settings:
   - **Ctrl+Tab** to switch to the previously seen tab. If you hold down **Ctrl** you get thumbnails of recent tabs you can **Tab** through.
   - **Ctrl+Shift+Tab** opens the tab list menu. Unfortunately this helpful shortcut is not available without this browser setting on.
