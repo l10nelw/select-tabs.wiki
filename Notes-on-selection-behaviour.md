@@ -7,7 +7,7 @@ Generated selections usually **exclude** pinned tabs, **except**:
 - when the target is a pinned tab
 - with a *Parent*-seeking command
 - with a single-additive command *(Add..., Trail...)*
-- with the *Invert* command, if the original selection included a pinned tab
+- with the *Invert Selection* command, if the original selection included a pinned tab
 
 ### Switching active tabs
 
@@ -19,4 +19,4 @@ For all other commands, any tab switch is incidental. Within a generated selecti
 
 - The currently active tab (the ideal; *Select Tabs* prefers not to switch tabs whenever possible)
 - The target tab (the one you right-clicked)
-- The leftmost selected tab
+- The nearest to the target tab
